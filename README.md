@@ -2,7 +2,7 @@
 
 A typer-like command line for pat: commands whose parameters take their
 types from the handler, getopt-style parsing, conversion and validation,
-generated help, exit codes. Built on [patdyn](../patdyn) (type
+generated help, exit codes. Built on [patdyn](https://github.com/pat-language/patdyn) (type
 descriptions, typed dynamic calls).
 
 ```pat
@@ -58,8 +58,8 @@ patcli/
 
 ```toml
 [dependencies]
-patcli = { path = "../patcli/src" }
-patdyn = { path = "../patdyn/src" }
+patcli = { github = "pat-language/patcli", tag = "v0.1.0" }
+patdyn = { github = "pat-language/patdyn", tag = "v0.1.0" }
 ```
 
 `cli.command(...)` registers a command; `cli.add(command(...))` is the

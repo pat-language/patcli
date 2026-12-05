@@ -5,4 +5,4 @@ entry = "test_cli.pat"
 
 [dependencies]
 patcli = { path = "../src" }
-patdyn = { path = "../../patdyn/src" }
+patdyn = { github = "pat-language/patdyn", tag = "v0.1.0" }
