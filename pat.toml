@@ -4,7 +4,7 @@ entry = "src/cli.pat"
 description = "A typer-like command line for pat: commands with typed options and arguments, auto help, exit codes"
 
 [pat]
-commit = "92eaace"
+commit = "7ecb7ee"
 
 [dependencies]
 patdyn = { path = "../patdyn/src" }
