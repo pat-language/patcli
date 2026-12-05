@@ -1,0 +1,8 @@
+# the tests import the libraries as a program depending on them does
+[package]
+name = "patcli_tests"
+entry = "test_cli.pat"
+
+[dependencies]
+patcli = { path = "../src" }
+patdyn = { path = "../../patdyn/src" }
