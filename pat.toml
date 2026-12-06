@@ -4,7 +4,7 @@ entry = "src/cli.pat"
 description = "A typer-like command line for pat: commands with typed options and arguments, auto help, exit codes"
 
 [pat]
-commit = "1805943"
+commit = "3afed9c"
 version = "0.7.4"         # the oldest pat it supports
 
 [dependencies]
